@@ -6,7 +6,7 @@
     <title>Inkdeep — A Solo Text Adventure</title>
     <meta
       name="description"
-      content="A solo text adventure you play by typing. Pick a hero, say what you do, and let the dice decide how it lands."
+      content="A solo text adventure you play by typing. Every room, item, and ending is written as you go."
     />
     <link rel="canonical" href="https://inkdeep-dev.github.io/" />
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
@@ -20,7 +20,7 @@
     <meta property="og:locale" content="en_US" />
     <meta
       property="og:description"
-      content="Pick a hero, type what you do, and let the dice decide. No two runs end the same way."
+      content="Pick a hero, type what you do, and let the dice decide. Every room, item, and ending is written as you go."
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Inkdeep" />
@@ -37,7 +37,7 @@
     <meta name="twitter:title" content="Inkdeep — A Solo Text Adventure" />
     <meta
       name="twitter:description"
-      content="A solo text adventure you play by typing. Pick a hero, say what you do, and let the dice decide how it lands."
+      content="A solo text adventure you play by typing. Every room, item, and ending is written as you go."
     />
     <meta name="twitter:image" content="https://inkdeep-dev.github.io/assets/og-image.png" />
 
@@ -65,7 +65,7 @@
         <span class="brand-word">Inkdeep</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="#descent">The descent</a>
+        <a href="#features">Features</a>
         <a href="#modes">Two moods</a>
         <a class="nav-github" href="https://github.com/inkdeep-dev/inkdeep">GitHub</a>
       </nav>
@@ -87,8 +87,8 @@
           <span class="rule" aria-hidden="true"></span>
           <p class="tagline">No two runs end the same way.</p>
           <p class="lede">
-            Pick a hero, then type what you do. The dice decide how it lands. Rooms are invented as
-            you reach them, and the dungeon master comments on your choices.
+            Pick a hero, then type what you do. The dice decide how it lands, and the dungeon
+            writes the rooms, the loot, and the ending as you go.
           </p>
           <div class="hero-actions">
             <a class="button button-cta" href="https://inkdeep-dev.github.io/inkdeep/">
@@ -110,61 +110,66 @@
           </div>
           <p class="hero-note">Free to play · No account · No install</p>
         </div>
-        <a class="scroll-cue" href="#descent" aria-label="Read on">
+        <a class="scroll-cue" href="#features" aria-label="Read on">
           <span aria-hidden="true"></span>
         </a>
       </section>
 
-      <section id="descent" class="section beats-section" aria-labelledby="descent-title">
+      <section id="features" class="section generation" aria-labelledby="features-title">
         <div class="section-head">
-          <p class="eyebrow">The Descent</p>
-          <h2 id="descent-title">A run, start to finish.</h2>
+          <p class="eyebrow">Made for this run</p>
+          <h2 id="features-title">Every floor, every item, written on the spot.</h2>
           <p class="section-lede">
-            Three choices, then the dungeon takes over. Nothing is written until you get there.
+            The gate is fixed. Everything beyond it is made for the run in front of you — rooms,
+            loot, and the last page. The dice and the rules keep it honest.
           </p>
         </div>
 
-        <ol class="beats">
-          <li class="beat">
-            <span class="beat-num" aria-hidden="true">01</span>
-            <h3>Choose a hero</h3>
-            <p>Three classic archetypes, each with their own scores, gear, and a reason to be down here.</p>
-          </li>
-          <li class="beat">
-            <span class="beat-num" aria-hidden="true">02</span>
-            <h3>Say what you do</h3>
-            <p>Take a suggestion or type your own. The dice decide how it lands.</p>
-          </li>
-          <li class="beat">
-            <span class="beat-num" aria-hidden="true">03</span>
-            <h3>Read the epilogue</h3>
-            <p>Every run ends with its own final page.</p>
-          </li>
-        </ol>
-      </section>
+        <div class="generation-grid">
+          <div class="feature-grid">
+            <article class="feature">
+              <p class="feature-label">The floors</p>
+              <h3>Written when you reach them.</h3>
+              <p>
+                Each encounter is invented from the dungeon, your hero, and what happened on the
+                floor before.
+              </p>
+            </article>
+            <article class="feature">
+              <p class="feature-label">The loot</p>
+              <h3>Never the same twice.</h3>
+              <p>
+                A reward is written for the encounter that hid it: its name, its look, and what it
+                does in the story all come from that room.
+              </p>
+            </article>
+            <article class="feature">
+              <p class="feature-label">Your words</p>
+              <h3>Use anything you carry.</h3>
+              <p>
+                Type what you do, including how you use an item. The dungeon master checks your
+                pack and decides how it goes. Clever play earns Flair.
+              </p>
+            </article>
+            <article class="feature">
+              <p class="feature-label">The ending</p>
+              <h3>A last page for this run.</h3>
+              <p>
+                When you reach the end, the epilogue is written for the hero who got there and the
+                things they did.
+              </p>
+            </article>
+          </div>
 
-      <section class="showcase" aria-labelledby="showcase-title">
-        <div class="showcase-copy">
-          <p class="eyebrow">The Dungeon Writes Back</p>
-          <h2 id="showcase-title">It remembers what you tried.</h2>
-          <p class="section-lede">
-            Rooms are made up as you reach them, and the mess you made on the last floor is waiting
-            when you come back. Improvise and you earn Flair. Fail a roll and it costs health.
-          </p>
-          <ul class="feature-list">
-            <li><span class="feature-mark" aria-hidden="true"></span>The same dungeon every run, never the same story</li>
-            <li><span class="feature-mark" aria-hidden="true"></span>Suggested actions, or your own words</li>
-            <li><span class="feature-mark" aria-hidden="true"></span>One epilogue per run</li>
-          </ul>
+          <figure class="showcase-frame">
+            <img
+              src="/assets/adventure.webp"
+              alt="The adventure screen: a hero sheet, an encounter, and a roll receipt showing the dice arithmetic."
+              loading="lazy"
+            />
+            <figcaption>The adventure screen, mid-run.</figcaption>
+          </figure>
         </div>
-        <figure class="showcase-frame">
-          <img
-            src="/assets/adventure.webp"
-            alt="The adventure screen: a hero sheet, an encounter, and a roll receipt showing the dice arithmetic."
-            loading="lazy"
-          />
-          <figcaption>The adventure screen, mid-run.</figcaption>
-        </figure>
       </section>
 
       <section id="modes" class="section modes-section" aria-labelledby="modes-title">
@@ -248,7 +253,7 @@
             <path d="M13.4 45.8H50.6L47.8 52H16.2Z" />
           </g>
         </svg>
-        <p>A small open-source project.</p>
+        <p>The dungeon is open source.</p>
       </div>
       <nav class="footer-links" aria-label="Project links">
         <a href="https://github.com/inkdeep-dev/inkdeep">Source</a>
