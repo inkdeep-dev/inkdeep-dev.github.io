@@ -28,7 +28,7 @@ The art, favicon, and social image are copied from the app in
 | --- | --- |
 | `assets/landing-dungeon-gate.webp` | `web/public/images/static/landing-dungeon-gate.webp` |
 | `assets/setup-fantasy-gatehouse.webp` | `web/public/images/static/setup-fantasy-gatehouse.webp` |
-| `assets/setup-fun-office-lobby.webp` | `web/public/images/static/setup-fun-office-lobby.webp` |
+| `assets/market-of-mirrors.webp` | `web/public/images/scenes/a-market-of-mirrors-sells-216aadeb.webp` |
 | `assets/epilogue-fantasy-vault-dawn.webp` | `web/public/images/static/epilogue-fantasy-vault-dawn.webp` |
 | `assets/adventure.webp` | `docs/screenshots/adventure.webp` |
 | `assets/og-image.png` | `web/public/og-image.png` |

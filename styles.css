@@ -14,8 +14,7 @@
   --gold-dim: rgba(201, 168, 106, 0.16);
   --serif: "Cormorant Garamond", "Cinzel", Georgia, serif;
   --display: "Cinzel", "Cormorant Garamond", Georgia, serif;
-  --sans: "Inter", "Fredoka", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --fun: "Fredoka", "Inter", system-ui, sans-serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --measure: 44rem;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
@@ -400,98 +399,18 @@ h2 {
   line-height: 1.8;
 }
 
-/* ------------------------------------------------------------ generation */
+/* ------------------------------------------------------------- features */
 
-.generation-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-  gap: clamp(2rem, 5vw, 4rem);
-  align-items: center;
-  margin-top: clamp(2.5rem, 5vw, 3.5rem);
-}
-
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  border-top: 1px solid var(--grid-strong);
-  border-left: 1px solid var(--grid);
-}
-
-.feature {
-  padding: 1.5rem 1.35rem 1.65rem;
-  border-right: 1px solid var(--grid);
-  border-bottom: 1px solid var(--grid);
-}
-
-.feature-label {
-  color: var(--gold);
-  font-size: 9px;
-  font-weight: 500;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-}
-
-.feature h3 {
-  margin-top: 0.65rem;
-  font-family: var(--serif);
-  font-size: clamp(1.15rem, 2vw, 1.3rem);
-  font-weight: 500;
-  line-height: 1.25;
-  color: var(--ivory);
-}
-
-.feature p:last-child {
-  margin-top: 0.55rem;
-  color: var(--muted);
-  font-size: 0.88rem;
-  font-weight: 300;
-  line-height: 1.7;
-}
-
-.showcase-frame {
-  position: relative;
-  padding: 0.6rem;
-  border: 1px solid var(--grid);
-  border-radius: 2px;
-  background: var(--panel);
-  box-shadow: 0 30px 80px -40px rgba(0, 0, 0, 0.9);
-}
-
-.showcase-frame::before {
-  content: "";
-  position: absolute;
-  inset: -1px 12% auto;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(201, 168, 106, 0.55), transparent);
-}
-
-.showcase-frame img {
-  width: 100%;
-  height: auto;
-  border: 1px solid rgba(255, 255, 255, 0.04);
-}
-
-.showcase-frame figcaption {
-  padding: 0.7rem 0.25rem 0.15rem;
-  color: rgba(168, 162, 184, 0.8);
-  font-size: 9px;
-  letter-spacing: 0.24em;
-  text-align: right;
-  text-transform: uppercase;
-}
-
-/* ----------------------------------------------------------------- modes */
-
-.mode-grid {
+.feature-cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1.25rem, 3vw, 1.75rem);
   margin-top: clamp(2.5rem, 5vw, 3.5rem);
 }
 
-.mode-card {
+.feature-card {
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--grid);
   border-radius: 2px;
   background: rgba(25, 20, 23, 0.95);
   transition:
@@ -500,33 +419,33 @@ h2 {
     background-color 200ms var(--ease);
 }
 
-.mode-art {
+.feature-art {
   position: relative;
   aspect-ratio: 16 / 9;
   overflow: hidden;
   background: var(--surface);
 }
 
-.mode-art img {
+.feature-art img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.82;
+  opacity: 0.85;
   transition: transform 400ms var(--ease);
 }
 
-.mode-art::after {
+.feature-art::after {
   content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(180deg, rgba(11, 10, 15, 0.05) 30%, rgba(25, 20, 23, 0.95) 100%);
 }
 
-.mode-body {
-  padding: 1.6rem 1.75rem 1.9rem;
+.feature-body {
+  padding: 1.5rem 1.75rem 1.9rem;
 }
 
-.mode-kicker {
+.feature-label {
   color: var(--gold);
   font-size: 9px;
   font-weight: 500;
@@ -534,22 +453,17 @@ h2 {
   text-transform: uppercase;
 }
 
-.mode-title {
+.feature-card h3 {
   margin-top: 0.55rem;
   font-family: var(--serif);
-  font-size: clamp(1.5rem, 3vw, 1.85rem);
+  font-size: clamp(1.45rem, 2.6vw, 1.75rem);
   font-weight: 500;
+  line-height: 1.2;
   color: var(--ivory);
 }
 
-.mode-title.fun {
-  font-family: var(--fun);
-  font-size: clamp(1.3rem, 2.6vw, 1.55rem);
-  letter-spacing: 0.01em;
-}
-
-.mode-body p:last-child {
-  margin-top: 0.7rem;
+.feature-body p:last-child {
+  margin-top: 0.65rem;
   color: var(--muted);
   font-size: 0.92rem;
   font-weight: 300;
@@ -557,13 +471,13 @@ h2 {
 }
 
 @media (hover: hover) {
-  .mode-card:hover {
+  .feature-card:hover {
     border-color: rgba(201, 168, 106, 0.35);
     background: #1d171a;
     transform: translateY(-2px);
   }
 
-  .mode-card:hover .mode-art img {
+  .feature-card:hover .feature-art img {
     transform: scale(1.03);
   }
 }
@@ -678,23 +592,15 @@ h2 {
 
 /* ------------------------------------------------------------ responsive */
 
-@media (max-width: 900px) {
-  .generation-grid {
+@media (max-width: 760px) {
+  .feature-cards {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .showcase-frame {
-    max-width: 46rem;
   }
 }
 
 @media (max-width: 700px) {
   .site-nav a:not(.nav-github) {
     display: none;
-  }
-
-  .mode-grid {
-    grid-template-columns: minmax(0, 1fr);
   }
 
   .scroll-cue {
@@ -704,12 +610,6 @@ h2 {
   .site-footer {
     align-items: flex-start;
     flex-direction: column;
-  }
-}
-
-@media (max-width: 640px) {
-  .feature-grid {
-    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -751,7 +651,7 @@ h2 {
     transition-duration: 0.01ms !important;
   }
 
-  .mode-card:hover {
+  .feature-card:hover {
     transform: none;
   }
 }
