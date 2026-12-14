@@ -556,11 +556,36 @@ h2 {
   height: 24px;
 }
 
-.footer-brand p {
+.footer-brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.footer-brand .footer-tagline {
   color: var(--muted);
   font-size: 10px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+}
+
+.footer-brand .footer-caption {
+  align-self: flex-start;
+  color: var(--modifier);
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  border-bottom: 1px solid transparent;
+  transition:
+    color 200ms var(--ease),
+    border-color 200ms var(--ease);
+}
+
+@media (hover: hover) {
+  .footer-brand .footer-caption:hover {
+    color: var(--gold);
+    border-bottom-color: rgba(201, 168, 106, 0.45);
+  }
 }
 
 .footer-links {
