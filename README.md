@@ -28,8 +28,7 @@ The art, favicon, and social image are copied from the app in
 | --- | --- |
 | `assets/landing-dungeon-gate.webp` | `web/public/images/static/landing-dungeon-gate.webp` |
 | `assets/epilogue-fantasy-vault-dawn.webp` | `web/public/images/static/epilogue-fantasy-vault-dawn.webp` |
-| `assets/shot-encounter.webp`, `shot-loot.webp`, `shot-words.webp` | Captured from a local run with `INK_DEEP_MODEL=fake` |
-| `assets/shot-ending.webp` | Cropped from `docs/screenshots/epilogue.webp` |
+| `assets/shot-floors.webp`, `shot-loot.webp`, `shot-words.webp`, `shot-ending.webp` | Captured from a local run of the app against a hand-written demo model (`INK_DEEP_MODEL=demo`, seed `480`), then cropped to the encounter, inventory, free-text box, and epilogue cards |
 | `assets/og-image.png` | `web/public/og-image.png` |
 | `assets/favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | `web/public/` |
 
