@@ -27,10 +27,9 @@ The art, favicon, and social image are copied from the app in
 | File | Source |
 | --- | --- |
 | `assets/landing-dungeon-gate.webp` | `web/public/images/static/landing-dungeon-gate.webp` |
-| `assets/setup-fantasy-gatehouse.webp` | `web/public/images/static/setup-fantasy-gatehouse.webp` |
-| `assets/market-of-mirrors.webp` | `web/public/images/scenes/a-market-of-mirrors-sells-216aadeb.webp` |
 | `assets/epilogue-fantasy-vault-dawn.webp` | `web/public/images/static/epilogue-fantasy-vault-dawn.webp` |
-| `assets/adventure.webp` | `docs/screenshots/adventure.webp` |
+| `assets/shot-encounter.webp`, `shot-loot.webp`, `shot-words.webp` | Captured from a local run with `INK_DEEP_MODEL=fake` |
+| `assets/shot-ending.webp` | Cropped from `docs/screenshots/epilogue.webp` |
 | `assets/og-image.png` | `web/public/og-image.png` |
 | `assets/favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | `web/public/` |
 
